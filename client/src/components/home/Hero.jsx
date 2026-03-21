@@ -11,9 +11,7 @@ const Hero = () => {
     const logos = [
         '/companies-logo/instagram.svg',
         '/companies-logo/framer.svg',
-        '/companies-logo/microsoft.svg',
         '/companies-logo/huawei.svg',
-        '/companies-logo/walmart.svg',
     ]
 
   return (
